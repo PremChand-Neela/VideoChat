@@ -1,0 +1,15 @@
+body {
+  /* Soft, modern gradient background with a solid fallback color */
+  background: linear-gradient(135deg, #e6f0ff 0%, #f6fbff 50%, #ffffff 100%);
+  background-color: #e6f0ff;
+  /* fallback */
+  color: #102a43;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
