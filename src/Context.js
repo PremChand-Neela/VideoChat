@@ -5,7 +5,7 @@ import Peer from "simple-peer";
 const SocketContext = createContext();
 
 // Socket server URL (use REACT_APP_SERVER_URL to override in development)
-const SOCKET_URL = process.env.REACT_APP_SERVER_URL || "http://localhost:3001";
+const SOCKET_URL = process.env.REACT_APP_SERVER_URL || "https://videochatbackend-rpzq.onrender.com/";
 const socket = io(SOCKET_URL, {
   transports: ["websocket"],
   reconnection: true,
